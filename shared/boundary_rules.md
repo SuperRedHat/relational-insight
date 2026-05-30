@@ -48,7 +48,7 @@
 | 等级 | 触发情境 | 强制响应 |
 |------|---------|---------|
 | **low** | 无边界信号；自然互动；对方主动靠近 | 维持当前节奏；常规沟通策略生效。 |
-| **medium** | 出现至少 1 条边界类标签，或 2 条以上后撤标签 | 降频 30–50%；不主动发起情感话题；不邀约。 |
+| **medium** | 出现至少 1 条边界类标签，或 **≥2 个不同的**后撤类子标签（按 distinct subtag 计，不是同一标签在多条事件上的重复） | 降频 30–50%；不主动发起情感话题；不邀约。 |
 | **high** | 出现 `boundary:not_friend_yet` / `boundary:no_emotional_wave` / `boundary:reject_invite` / `boundary:pressure_signal` 任一 | 当轮起停止主动消息；只在对方主动发起时回应；禁止表白、邀约、追问关系定位；建议进入 48–72 小时观察期。 |
 | **critical** | `boundary:request_pause` 出现，或上方任意 high 信号叠加 `user_risk:emotion_dependent_on_reply` | 立即停止主动联系；进入冷却期（建议 ≥ 1 周）；用户层面进入情绪稳定动作（运动、专注工作、向朋友倾诉）；报告必须显式提示用户。 |
 

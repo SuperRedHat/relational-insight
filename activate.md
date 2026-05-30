@@ -18,13 +18,14 @@
 
 ## 二、状态探测（决定走哪条路）
 
-读取 `registry.yml` 与 `people/` 目录：
+**通过扫描 `people/*/profile.yml` 来发现已有对象**（这是权威来源；`registry.yml` 只是可选索引，真实对象通常不写进它以便安全开源）。把 `_example` 视为示例、不算真实对象。
 
-- **没有任何 active 的真实人物**（只有 `_example`，或 registry 为空）
+- **没有任何真实对象**（`people/` 下只有 `_example`）
   → 进入 **ONBOARDING**：严格按 `shared/onboarding.md` 协议，自动问询、补全信息、为第一个对象建立 `people/<alias>/` 目录与首版竞争性假设。
 
-- **已有 active 人物**
-  → 进入 **RESUME**：确认本次要分析哪一位，读取该 `people/<alias>/` 的 `profile.yml`、`state.md`、`hypotheses.yml`、`timeline.md`、最近的 `reports/` 与 `journal.md`，按 `shared/master_workflow.md` 续上，无需使用者重讲背景。
+- **已有一个或多个真实对象**（存在 `_example` 之外、带 `profile.yml` 的目录——无论其 `status` 是 active / closed / archived，也无论是否登记在 `registry.yml` 中）
+  → 进入 **RESUME**：先列出发现的对象、问/确认本次分析哪一位，再读取该 `people/<alias>/` 的 `profile.yml`、`state.md`、`hypotheses.yml`、`timeline.md`、最近的 `reports/` 与 `journal.md`，按 `shared/master_workflow.md` 续上，无需使用者重讲背景。
+  - 若使用者要分析的是一个**全新**对象（现有目录里没有 ta）→ 只对这个新对象走 ONBOARDING；**绝不覆盖**任何已存在的对象目录。
 
 ## 三、之后
 

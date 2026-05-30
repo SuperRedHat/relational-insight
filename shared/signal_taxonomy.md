@@ -14,6 +14,8 @@
 
 每条事件可同时携带多个标签，例如一句倾诉可能同时是 `proximity:deep_self_disclosure` 与 `breakup_residue:mention_ex`。
 
+> 说话人字段用中性角色枚举 `speaker: subject | user | unknown`——**不要**用 `her` / `him` / `她` / `他` 作为 speaker 值；性别记录在 `people/<alias>/profile.yml` 的显式字段，不写进角色。
+
 ## 一、靠近信号（proximity）
 
 对方主动缩短关系距离的行为。
@@ -98,7 +100,14 @@
 
 - `self_awareness:mis_attribution_risk` — 对方主动指认 / 防御自己可能产生的情绪错觉（如"和你说话会让我产生错觉"、"那些话只是替过去的我说的"）。**正确读法是"对方有自觉地避免任何错觉发展"，不是"对方有感觉但在压抑"。**
 
-## 九、标签使用规则
+## 九、基线 / 中性（baseline）
+
+正常、无明显推进或后撤的互动。显式标注它，是为了让"一切如常"成为可记录的**反证**（例如对"对方在后撤"假设的反证），而不是被默默忽略。
+
+- `baseline:steady_contact` — 回复节奏、长度、温度都处于双方常态范围，无明显升降。
+- `baseline:neutral_exchange` — 事务性 / 中性内容往来，不承载明显关系信号。
+
+## 十、标签使用规则
 
 1. 标签由 LLM 在 `shared/prompts/analyze_new_input.md` 阶段为每个事件打上。
 2. 同一事件可携带多个标签；多个标签可来自不同 category。

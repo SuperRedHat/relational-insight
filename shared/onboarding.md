@@ -49,13 +49,15 @@
 
 在 `people/<alias>/` 下创建（参考 `people/_example/` 的形态）：
 
-1. `profile.yml` —— 按 `docs/ARCHITECTURE.md` §3 schema 填入；缺的字段填 `unknown`。
-2. `state.md` —— 当前阶段 + 核心判断（低置信度）+ 边界风险初判 + 信号汇总表。
-3. `hypotheses.yml` —— **≥2 条竞争性、低置信度（建议 0.3–0.5）初始假设**，每条含 9 字段；第一天信息薄，**禁止给确定结论**。
-4. `timeline.md` —— 用认识经历建几个种子 T 节点（不确定的时间标 `unknown`）。
-5. `journal.md` —— 一条初始化日志（取代外部任务/日志工具）。
-6. 若有聊天记录 → 用 `tools/prepare_context.py --person <alias>` 或直接读，生成 `data/processed/context_packs/*.yml`。
-7. 在根 `registry.yml` 的 `people:` 下追加该对象（alias / status: active / relationship_type）。
+1. `profile.yml` —— 按 `docs/ARCHITECTURE.md` §3 schema 填入；缺的字段填 `unknown`。**（必备）**
+2. 若有聊天记录 → **先**用 `tools/prepare_context.py --person <alias>` 或直接读，生成 `data/processed/context_packs/*.yml`。**先建上下文包再写假设**，假设里的 `evt_xxxx` 引用才有出处（否则 evidence_audit 会报"evt 找不到"）。
+3. `hypotheses.yml` —— **≥2 条竞争性、低置信度（建议 0.3–0.5）初始假设**，每条含 9 字段，证据引用上一步的 `evt_xxxx`；第一天信息薄，**禁止给确定结论**。**（必备）**
+4. `state.md` —— 当前阶段 + 核心判断（低置信度）+ 边界风险初判 + 信号汇总表。**（必备）**
+5. `timeline.md` —— 用认识经历建几个种子 T 节点（不确定的时间标 `unknown`）。**（必备）**
+6. `journal.md` —— 一条初始化日志（取代外部任务/日志工具）。**（必备）**
+7. **不要**把真实对象写进根 `registry.yml`（那是会提交进公开仓库的文件）——真实对象由 `activate.md` 扫描 `people/*/profile.yml` 自动发现；`registry.yml` 保持只含 `_example`。
+
+> 必备文件 = 1 / 3 / 4 / 5 / 6（validator 会检查）；上下文包(2)在有输入时创建。
 
 > 环境降级：若你（AI）当前**不能写文件**（如网页版），就把每个文件的内容**直接输出**给使用者，让其保存到对应路径；问询与分析照常在对话里进行。
 

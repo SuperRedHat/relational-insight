@@ -40,6 +40,8 @@
 4. **reply_strategy** → 仅在 boundary 通过后，给低压、尊重边界的建议/可选回复草稿；过 `boundary_rules.md` §4 五问过滤。
 5. **evidence_audit** → 自审证据/反证/置信度/不确定性；检查 confidence 是否被希望或焦虑错误拉动。
 
+> 写盘时机（化解 update_model 与本循环的张力）：**交互式**使用时，可在第 2 步后先把"更新计划"念给使用者确认再写；**连续/自动化**运行时，直接写入并在 `journal.md` 记一条变更，让 journal 成为可回溯检查点——不要因为等待确认而停在半途。
+
 ## 4. 出报告 + 回写
 
 - 生成 `people/<alias>/reports/YYYY-MM-DD-analysis.md`（必要时再加 `-strategy.md` / `-diff.md`），结构见 `people/_example/reports/` 范例：本轮输入 / 竞争性假设(含置信度) / 关系定位 / 边界与风险 / 证据 / 反证与不确定性 / 建议行动 / 下一步观察点。

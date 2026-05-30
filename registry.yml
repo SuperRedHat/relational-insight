@@ -9,18 +9,14 @@ people:
     note: "Synthetic reference example for CI and new users"
 
   # -------------------------------------------------------------------
-  # HOW TO ADD A REAL PERSON (template — keep commented out here)
+  # REAL PEOPLE ARE NOT LISTED HERE.
   #
-  # 1. Create people/<alias>/ directory (gitignored by default via /people/*).
-  #    Only _example is exempted: !/people/_example/
-  # 2. Run onboarding (activate.md → registry is non-empty → RESUME mode skipped
-  #    for new alias → onboarding flow for that alias).
-  # 3. Add a row below, then uncomment:
+  # This committed file intentionally contains ONLY _example. Your real
+  # subjects live in gitignored people/<alias>/ directories and are
+  # AUTO-DISCOVERED by scanning people/*/profile.yml (see activate.md) —
+  # they do NOT need a row here, and you should NOT add them, so this file
+  # stays safe to publish.
   #
-  # - alias: A                       # short pseudonym, never a real name
-  #   status: active                 # active | closed | archived
-  #   relationship_type: ex_romantic # romantic_interest|dating|ex|friendship|situationship|...
-  #   note: "Optional private note"  # stays gitignored with the people/ dir
-  #
-  # Real people's people/<alias>/ directories are gitignored and NEVER pushed.
+  # To add a real subject: just create people/<alias>/ (gitignored by
+  # /people/* ; only _example is exempt) and run onboarding via activate.md.
   # -------------------------------------------------------------------
