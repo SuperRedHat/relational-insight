@@ -1,0 +1,69 @@
+{
+  "chat_type": "private",
+  "is_group": false,
+  "message_count": 5,
+  "time_range": {"first": "2026-05-20 10:00", "last": "2026-05-20 10:30"},
+  "username": "synthetic_test_user",
+  "messages": [
+    {
+      "index": 1,
+      "local_id": 1,
+      "time": "2026-05-20 10:00",
+      "timestamp": 1747728000,
+      "direction": "contact",
+      "sender": "",
+      "sender_raw": "",
+      "sender_display": "SYNTHETIC_SUBJECT",
+      "type": "文本",
+      "content": "你好，最近怎么样。"
+    },
+    {
+      "index": 2,
+      "local_id": 2,
+      "time": "2026-05-20 10:05",
+      "timestamp": 1747728300,
+      "direction": "me",
+      "sender": "",
+      "sender_raw": "",
+      "sender_display": "SYNTHETIC_USER",
+      "type": "文本",
+      "content": "还行，你呢。"
+    },
+    {
+      "index": 3,
+      "local_id": 3,
+      "time": "2026-05-20 10:10",
+      "timestamp": 1747728600,
+      "direction": "contact",
+      "sender": "",
+      "sender_raw": "",
+      "sender_display": "SYNTHETIC_SUBJECT",
+      "type": "图片",
+      "content": "[图片二进制]"
+    },
+    {
+      "index": 4,
+      "local_id": 4,
+      "time": "2026-05-20 10:20",
+      "timestamp": 1747729200,
+      "direction": "me",
+      "sender": "",
+      "sender_raw": "",
+      "sender_display": "SYNTHETIC_USER",
+      "type": "表情",
+      "content": "[表情]"
+    },
+    {
+      "index": 5,
+      "local_id": 5,
+      "time": "2026-05-20 10:30",
+      "timestamp": 1747729800,
+      "direction": "contact",
+      "sender": "",
+      "sender_raw": "",
+      "sender_display": "SYNTHETIC_SUBJECT",
+      "type": "文本",
+      "content": "这是一段很长的合成测试消息，用于测试 max_content_length 截断逻辑。这条消息故意写得比较长，至少要超过 280 个字符。Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+    }
+  ]
+}
