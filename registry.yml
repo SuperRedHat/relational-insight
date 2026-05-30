@@ -1,0 +1,26 @@
+registry_version: 1
+
+people:
+  # _example is the ONLY entry committed to the public repo.
+  # It is 100% fictional synthetic data — a reference implementation for CI and new users.
+  - alias: _example
+    status: active
+    relationship_type: dating
+    note: "Synthetic reference example for CI and new users"
+
+  # -------------------------------------------------------------------
+  # HOW TO ADD A REAL PERSON (template — keep commented out here)
+  #
+  # 1. Create people/<alias>/ directory (gitignored by default via /people/*).
+  #    Only _example is exempted: !/people/_example/
+  # 2. Run onboarding (activate.md → registry is non-empty → RESUME mode skipped
+  #    for new alias → onboarding flow for that alias).
+  # 3. Add a row below, then uncomment:
+  #
+  # - alias: A                       # short pseudonym, never a real name
+  #   status: active                 # active | closed | archived
+  #   relationship_type: ex_romantic # romantic_interest|dating|ex|friendship|situationship|...
+  #   note: "Optional private note"  # stays gitignored with the people/ dir
+  #
+  # Real people's people/<alias>/ directories are gitignored and NEVER pushed.
+  # -------------------------------------------------------------------

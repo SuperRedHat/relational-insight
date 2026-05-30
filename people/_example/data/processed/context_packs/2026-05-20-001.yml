@@ -1,0 +1,96 @@
+# Context Pack — 2026-05-20-001
+# SYNTHETIC DATA: fictional example for framework demonstration only.
+
+analysis_id: "2026-05-20-001"
+person_alias: "_example"
+generated_at: "2026-05-20"
+source_files:
+  - "data/raw/text/2026-05-20-sample-chat.md"
+
+input_summary:
+  source_types: [text]
+  time_range: "2026-05-13 evening 至 2026-05-20 end-of-day"
+  total_events: 5
+
+events:
+  - id: evt_0001
+    time: "2026-05-13 evening"
+    speaker: subject
+    source_type: text
+    content_summary: "约会结束时，对方主动提议下次一起去新日料店，并主动表示帮用户订座。"
+    raw_excerpt: "下次我们可以试试那家新开的日料？我帮你订座？"
+    confidence: 0.90
+    uncertainty: null
+    tags:
+      - proximity:invite_meet
+      - proximity:emotional_responsiveness
+
+  - id: evt_0002
+    time: "2026-05-14"
+    speaker: subject
+    source_type: text
+    content_summary: "用户问对方回家是否顺利，对方仅回复单字'嗯，顺利的'，话题未延续。"
+    raw_excerpt: "嗯，顺利的。"
+    confidence: 0.85
+    uncertainty: null
+    tags:
+      - withdrawal:short_reply
+
+  - id: evt_0003
+    time: "2026-05-16"
+    speaker: subject
+    source_type: text
+    content_summary: "用户询问近况，对方简短回复'有点事'，未展开。"
+    raw_excerpt: "还好，有点事。"
+    confidence: 0.85
+    uncertainty: null
+    tags:
+      - withdrawal:short_reply
+      - withdrawal:decrease_frequency
+
+  - id: evt_0004
+    time: "2026-05-19"
+    speaker: subject
+    source_type: text
+    content_summary: "用户追问日料订座进展，对方以'最近比较忙'回应，未给出明确计划。"
+    raw_excerpt: "最近比较忙，我再看看。"
+    confidence: 0.85
+    uncertainty: "无法确认是真实时间压力还是避免推进"
+    tags:
+      - withdrawal:short_reply
+      - withdrawal:topic_deflection
+      - self_repair:focus_work
+
+  - id: evt_0005
+    time: "2026-05-20"
+    speaker: subject
+    source_type: text
+    content_summary: "用户主动释压（'不着急，你忙完了说'），对方当日无回复。"
+    raw_excerpt: null
+    confidence: 0.75
+    uncertainty: "无回复可能是忙碌、或在观望，也可能是降温信号"
+    tags:
+      - withdrawal:decrease_frequency
+      - withdrawal:delayed_response
+
+signals_summary:
+  proximity:
+    - "proximity:invite_meet (evt_0001)"
+    - "proximity:emotional_responsiveness (evt_0001)"
+  withdrawal:
+    - "withdrawal:short_reply (evt_0002, evt_0003, evt_0004)"
+    - "withdrawal:decrease_frequency (evt_0003, evt_0005)"
+    - "withdrawal:topic_deflection (evt_0004)"
+    - "withdrawal:delayed_response (evt_0005)"
+  boundary: []
+  breakup_residue: []
+  self_repair:
+    - "self_repair:focus_work (evt_0004)"
+  relationship_position: []
+  user_risk: []
+  self_awareness: []
+
+boundary_alerts:
+  current_risk_level: medium
+  triggers:
+    - "withdrawal:decrease_frequency x2 + withdrawal:short_reply x3 — per boundary_rules §1 辅助触发条件"

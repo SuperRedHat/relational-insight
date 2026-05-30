@@ -1,0 +1,58 @@
+# Hypotheses — _example
+# SYNTHETIC DATA: fictional example for framework demonstration only.
+# All content is invented; no real person is represented.
+#
+# Architecture requirement: >=2 competing low-confidence hypotheses.
+# Each hypothesis MUST have all 9 fields:
+#   id / claim / confidence / status / supporting_evidence /
+#   counter_evidence / risk_if_wrong / next_observation / recommended_action
+
+hypotheses:
+
+  - id: H001
+    claim: >
+      对方（男性）对这段约会关系存在早期阶段的轻微退缩（early-stage ambivalence /
+      mild pull-back）：暖约会后的降温反映其对关系推进速度感到轻微不适，
+      或对双方相容性仍在评估中，尚未确定是否要继续深入。
+    confidence: 0.40
+    status: active
+    supporting_evidence:
+      - evt_0002   # 约会次日单字回复，缺乏约会后的自然延续热度
+      - evt_0003   # 两日后问候仍短促，未主动分享近况
+      - evt_0004   # 对自己主动提出的订座计划以"比较忙"回避
+    counter_evidence:
+      - evt_0001   # 约会当晚主动邀约下次、主动表示帮订座，呈现高靠近意愿
+    risk_if_wrong: >
+      若实际是情境性忙碌（H002 为真），错误地将降温归因为情感退缩，
+      可能导致用户不必要地降低自我价值感或提前退出一段仍有潜力的关系。
+    next_observation: >
+      观察对方在无用户主动推进的情况下，是否在未来 5–7 天内主动发起联系；
+      以及若双方有自然对话机会，其回复深度与主动性是否回升。
+    recommended_action: >
+      维持低压节奏：用户可在 3–5 天后发送一条轻松、不含期待感的消息（如分享
+      一件有趣小事），观察对方回应质量。不主动追问订座计划或关系进展。
+      边界风险 medium，不主动发起情感话题。
+
+  - id: H002
+    claim: >
+      降温是情境性的（situational stress / life event），与关系态度无关：
+      对方近一周面临工作或生活压力，导致消息频率和长度整体下降，
+      并非针对这段关系的退缩或模糊信号。
+    confidence: 0.45
+    status: active
+    supporting_evidence:
+      - evt_0004   # 对方明确提到"最近比较忙"，给出了情境性解释
+      - evt_0005   # 当日无回复可能与忙碌状态一致，而非刻意冷落
+    counter_evidence:
+      - evt_0002   # 约会次日（应相对空闲）回复仍极短，早于"忙碌"自述
+      - evt_0003   # 降温早于对方自述忙碌时间节点两天
+    risk_if_wrong: >
+      若实际是关系层面的退缩（H001 为真），过度相信情境解释可能导致用户
+      错过早期调整节奏的机会，在对方已有轻微不适时继续维持原有接触频率。
+    next_observation: >
+      若对方在"忙碌期"结束后（自然时间节点约 1–2 周）回复频率和深度自然回升，
+      则 H002 获得支持；若频率和深度维持低水位，则 H001 权重上升。
+    recommended_action: >
+      给予对方空间，不主动询问"忙完了吗"或催促计划落实。
+      用户可专注于自身事务，避免情绪被回复频率牵动（见 user_risk:emotion_dependent_on_reply）。
+      若对方主动联系，以自然轻松的姿态回应即可，无需刻意弥补沉默。

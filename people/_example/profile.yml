@@ -1,0 +1,22 @@
+subject_id: _example
+alias: "_example"              # 匿名 handle；committed 文件中永不用真名
+status: active                 # active | closed | archived
+created_at: "2026-05-20"
+knowledge_base_version: 1      # 该人物建模所基于的知识库版本
+
+subject:                       # 被分析对象（属性，非角色）
+  gender: male                 # female | male | nonbinary | unknown
+  orientation: unknown
+
+user:                          # 使用者自己（属性，非角色）
+  gender: female
+
+relationship_type: dating      # romantic_interest|dating|ex|friendship|situationship|...
+relationship_orientation: hetero  # 决定适用哪套动力学/文献
+
+analysis_goal: "理解最近的降温，健康回应而不施压"  # 必须健康导向
+boundary_baseline: medium      # low | medium | high
+
+# NOTE: This is a 100% FICTIONAL synthetic example.
+# It exists solely as a reference implementation and CI fixture.
+# No real person is represented here.
