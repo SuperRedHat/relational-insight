@@ -1,0 +1,58 @@
+# Onboarding intake schema —— shared/onboarding.md 据此向使用者逐项问询补全。
+# 每字段: required(是否必填) / ask(怎么问) / lands(落点) / note。
+# 规则: 缺失一律标 unknown, 绝不替使用者编造; 已给的跳过, 不甩整张表单。
+
+intake_schema_version: 1
+
+fields:
+  - key: analysis_goal
+    required: true
+    ask: "你最想搞清楚的是什么？(先问目标——它同时决定边界与安全基线)"
+    lands: "profile.yml -> analysis_goal"
+    note: "若目标偏操控/挽回/监视, 温和重定向到 '理解 + 健康回应 / 体面收尾'。"
+
+  - key: alias
+    required: true
+    ask: "给 ta 起一个匿名代号 (不用真名, 保护隐私), 比如 M、A。"
+    lands: "profile.yml -> alias; registry.yml -> people[].alias"
+
+  - key: subject_gender_orientation
+    required: true
+    ask: "方便了解 ta 的性别与取向吗？影响适用哪套理论 (可答 unknown)。"
+    lands: "profile.yml -> subject.gender / subject.orientation"
+    note: "性别是 profile 里的显式数据, 不写进 speaker 角色; speaker 只用 subject/user/unknown。"
+
+  - key: user_gender
+    required: true
+    ask: "你自己的性别？(用于更准确的关系动力学判断)"
+    lands: "profile.yml -> user.gender"
+
+  - key: relationship_type
+    required: true
+    ask: "你们现在算什么关系？暧昧 / 在一起 / 分手 / 朋友 / 说不清…"
+    lands: "profile.yml -> relationship_type, relationship_orientation"
+
+  - key: relationship_status_now
+    required: true
+    ask: "现在状态怎么样？最近有什么变化？"
+    lands: "people/<alias>/state.md (当前阶段)"
+
+  - key: how_met_history
+    required: false
+    ask: "简单讲讲怎么认识的、到现在的来龙去脉？记不清可跳过。"
+    lands: "people/<alias>/timeline.md (种子节点)"
+
+  - key: recent_trigger
+    required: false
+    ask: "最近让你想分析的是哪件具体的事？"
+    lands: "people/<alias>/data/raw/notes/ (+ 首个事件)"
+
+  - key: chat_records
+    required: false
+    ask: "有聊天记录可以贴给我或放进 data/raw/ (JSON、文本、截图都行)。没有也能先开始。"
+    lands: "people/<alias>/data/raw/{json,text,screenshots}/"
+
+  - key: boundary_baseline
+    required: false
+    ask: "(通常无需直接问) 从对话推断是否已有明确边界信号; 默认 medium。"
+    lands: "profile.yml -> boundary_baseline"
