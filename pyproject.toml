@@ -1,0 +1,15 @@
+[project]
+name = "relational-insight"
+version = "0.1.0"
+description = "Offline, prompt-driven framework for understanding interpersonal dynamics — for self-insight and healthy communication."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+keywords = ["relationships", "psychology", "llm", "offline", "self-reflection"]
+dependencies = ["PyYAML>=6.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
