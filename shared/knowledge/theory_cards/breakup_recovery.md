@@ -1,3 +1,29 @@
+---
+id: breakup_recovery
+title: 关系结束恢复卡片
+version: 1.0
+last_updated: 2026-05-30
+maturity: established
+applies_to_tags:
+  - breakup_residue:reactive_grief
+  - breakup_residue:mention_ex
+  - breakup_residue:closure_seeking
+  - breakup_residue:idealize_ex
+  - breakup_residue:contact_with_ex
+  - breakup_residue:identity_rebuild
+  - proximity:initiate_contact
+  - proximity:deep_self_disclosure
+  - self_repair:focus_work
+  - self_repair:focus_body
+  - self_repair:reorder_life
+  - self_repair:seek_solitude
+  - self_repair:seek_support
+  - relationship_position:trusted_listener
+sources:
+  - sbarra_2006
+  - brumbaugh_fraley_2015
+---
+
 # 关系结束恢复卡片（breakup_recovery）
 
 > 来源：Sbarra (2006), *Predicting the onset of emotional recovery following nonmarital relationship dissolution*；Brumbaugh & Fraley (2015), *Too fast, too soon? Romantic relationship dynamics after a relationship breakup*。

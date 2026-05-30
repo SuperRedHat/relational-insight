@@ -1,0 +1,10 @@
+knowledge_base_version: 1
+cards:
+  - {id: attachment, file: theory_cards/attachment.md, version: 1.0, maturity: established}
+  - {id: triangular_love, file: theory_cards/triangular_love.md, version: 1.0, maturity: established}
+  - {id: investment_model, file: theory_cards/investment_model.md, version: 1.0, maturity: established}
+  - {id: intimacy_process, file: theory_cards/intimacy_process.md, version: 1.0, maturity: established}
+  - {id: breakup_recovery, file: theory_cards/breakup_recovery.md, version: 1.0, maturity: established}
+  - {id: rejection_sensitivity, file: theory_cards/rejection_sensitivity.md, version: 1.0, maturity: established}
+references_file: references.yml
+custom_dir: custom/

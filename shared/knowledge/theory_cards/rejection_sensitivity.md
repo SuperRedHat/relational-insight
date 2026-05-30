@@ -1,3 +1,28 @@
+---
+id: rejection_sensitivity
+title: 拒绝敏感性与风险调节卡片
+version: 1.0
+last_updated: 2026-05-30
+maturity: established
+applies_to_tags:
+  - withdrawal:delayed_response
+  - withdrawal:emotional_flatness
+  - withdrawal:short_reply
+  - boundary:request_pause
+  - boundary:end_contact
+  - boundary:pressure_signal
+  - boundary:reject_invite
+  - user_risk:over_explain
+  - user_risk:over_pursue
+  - user_risk:emotion_dependent_on_reply
+  - user_risk:emotional_extraction
+  - user_risk:treat_other_as_container
+  - self_awareness:mis_attribution_risk
+sources:
+  - downey_feldman_1996
+  - murray_holmes_collins_2006
+---
+
 # 拒绝敏感性与风险调节卡片（rejection_sensitivity）
 
 > 来源：Downey & Feldman (1996), *Implications of rejection sensitivity for intimate relationships*；Murray, Holmes & Collins (2006), *Optimizing assurance: the risk regulation system in relationships*。

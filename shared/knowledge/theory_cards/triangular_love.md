@@ -1,3 +1,25 @@
+---
+id: triangular_love
+title: 三角爱情理论卡片
+version: 1.0
+last_updated: 2026-05-30
+maturity: established
+applies_to_tags:
+  - proximity:deep_self_disclosure
+  - proximity:emotional_responsiveness
+  - proximity:invite_meet
+  - withdrawal:past_tense_framing
+  - boundary:not_friend_yet
+  - boundary:no_emotional_wave
+  - breakup_residue:mention_ex
+  - breakup_residue:idealize_ex
+  - relationship_position:potential_partner
+  - relationship_position:friend_or_acquaintance
+  - relationship_position:past_important_person
+sources:
+  - sternberg_1986
+---
+
 # 三角爱情理论卡片（triangular_love）
 
 > 来源：Sternberg (1986), *A triangular theory of love*。

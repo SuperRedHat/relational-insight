@@ -1,3 +1,26 @@
+---
+id: intimacy_process
+title: 亲密过程模型卡片
+version: 1.0
+last_updated: 2026-05-30
+maturity: established
+applies_to_tags:
+  - proximity:deep_self_disclosure
+  - proximity:emotional_responsiveness
+  - proximity:recall_shared_history
+  - withdrawal:short_reply
+  - withdrawal:topic_deflection
+  - withdrawal:emotional_flatness
+  - boundary:pressure_signal
+  - user_risk:over_explain
+  - user_risk:emotional_extraction
+  - user_risk:treat_other_as_container
+sources:
+  - reis_shaver_1988
+  - laurenceau_1998
+  - aron_1997
+---
+
 # 亲密过程模型卡片（intimacy_process）
 
 > 来源：Reis & Shaver (1988), *Intimacy as an interpersonal process*；Laurenceau, Barrett & Pietromonaco (1998)；Aron et al. (1997), 亲密生成实验。

@@ -1,3 +1,27 @@
+---
+id: attachment
+title: 成人依恋理论卡片
+version: 1.0
+last_updated: 2026-05-30
+maturity: established
+applies_to_tags:
+  - proximity:initiate_contact
+  - proximity:deep_self_disclosure
+  - withdrawal:short_reply
+  - withdrawal:topic_deflection
+  - withdrawal:delayed_response
+  - withdrawal:emotional_flatness
+  - boundary:request_independence
+  - boundary:no_high_frequency
+  - boundary:pressure_signal
+  - user_risk:over_explain
+  - user_risk:over_pursue
+sources:
+  - hazan_shaver_1987
+  - bartholomew_horowitz_1991
+  - mikulincer_shaver_2016
+---
+
 # 成人依恋理论卡片（attachment）
 
 > 来源：Hazan & Shaver (1987)；Bartholomew & Horowitz (1991)；Mikulincer & Shaver, *Attachment in Adulthood*。

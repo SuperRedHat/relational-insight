@@ -1,3 +1,24 @@
+---
+id: investment_model
+title: 投入模型理论卡片
+version: 1.0
+last_updated: 2026-05-30
+maturity: established
+applies_to_tags:
+  - breakup_residue:mention_ex
+  - breakup_residue:idealize_ex
+  - breakup_residue:reactive_grief
+  - breakup_residue:closure_seeking
+  - breakup_residue:contact_with_ex
+  - self_repair:reorder_life
+  - self_repair:focus_work
+  - self_repair:focus_body
+  - relationship_position:past_important_person
+  - relationship_position:trusted_listener
+sources:
+  - rusbult_1980
+---
+
 # 投入模型理论卡片（investment_model）
 
 > 来源：Rusbult (1980), *Commitment and satisfaction in romantic associations*。
