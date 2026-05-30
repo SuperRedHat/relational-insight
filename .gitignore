@@ -1,0 +1,25 @@
+# ════════════════════════════════════════════════════════════════════
+#  PRIVACY — real per-person data must NEVER be committed.
+#  Everything under people/ is ignored EXCEPT the synthetic _example/.
+#  Your real subjects (people/A, people/B, ...) stay local only.
+# ════════════════════════════════════════════════════════════════════
+/people/*
+!/people/_example/
+
+# Tool / workflow state — this framework is intentionally tool-free.
+/.claude/
+/.council/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
