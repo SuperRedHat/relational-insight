@@ -25,14 +25,7 @@ tooling. One activation prompt + the files in this repo, run by any file-capable
 
 ### Quick start
 
-1. Clone the repo.
-2. Paste **`activate.md`** into a file-capable AI.
-3. On first run it interviews you — your goal, who's involved, the backstory, any chat
-   logs — and builds your first subject under `people/<alias>/`. Missing info is **asked
-   for, never invented**.
-4. Later, just say: *"here's new chat, update the model"* or *"is now a good time to message?"*
-
-See **`people/_example/`** for a complete worked example.
+Open this repo in any file-capable AI (Claude Code, Cursor, Codex, or a web chat with file upload) and tell it to **read `activate.md` in the project root** — that one prompt boots everything (it interviews you on first run, then picks up where you left off). See `people/_example/` for a complete worked example.
 
 ### Highlights
 
@@ -83,13 +76,7 @@ relational-insight 帮你基于自己的聊天记录与线下观察，用心理�
 
 ### 快速开始
 
-1. 克隆仓库。
-2. 把 **`activate.md`** 整段粘贴给能读写文件的 AI。
-3. 首次使用会问询你——目标、涉及的人、来龙去脉、聊天记录——并在 `people/<alias>/`
-   建立第一个对象。缺失的信息会**问你，绝不编造**。
-4. 之后直接说：*"有新聊天记录，更新模型"* 或 *"现在适合发消息吗？"*
-
-完整范例见 **`people/_example/`**。
+用任意能读写文件的 AI（Claude Code / Cursor / Codex / 能上传文件的网页版）打开本仓库，让它**阅读根目录下的 `activate.md`**——这一句就能启动一切（首次会问询你，之后自动接续）。完整范例见 `people/_example/`。
 
 ### 特性
 
