@@ -116,7 +116,7 @@ raw 输入 (json/text/screenshot/note)
   → 回写 journal.md（取代外部任务管理器的日志）
 ```
 
-假设条目必备 9 字段：`id / claim / confidence / status / supporting_evidence / counter_evidence / risk_if_wrong / next_observation / recommended_action`，任一议题 ≥2 竞争性假设。
+假设条目必备 9 字段：`id / claim / confidence / status / supporting_evidence / counter_evidence / risk_if_wrong / next_observation / recommended_action`，任一议题 ≥2 竞争性假设。可选补充字段：`notes`（用于记录退休原因、人工备注等；不在必备 9 字段内，validator 不强制）。
 
 ## 7. 知识层升级机制
 

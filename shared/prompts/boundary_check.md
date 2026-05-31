@@ -11,7 +11,7 @@
 - `shared/boundary_rules.md`（红线 + 高风险禁止策略）
 - 本轮 `shared/prompts/analyze_new_input.md` 的 `boundary_alerts` 与 `user_risk_alerts`
 - `shared/prompts/reply_strategy.md` 拟生成的草稿（若已存在）
-- `shared/knowledge/theory_cards/rejection_sensitivity.md`（必读）
+- `shared/knowledge/theory_cards/rejection_sensitivity.md`（**必读**；若前序 analyze 阶段未加载，在此直接读取——本提示词不假设它已被读过）
 - 必要时 `shared/knowledge/theory_cards/breakup_recovery.md`、`attachment.md`
 
 ## 二、扫描对象
